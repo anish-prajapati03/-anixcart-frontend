@@ -1,16 +1,51 @@
-# React + Vite
+AnixCartx Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AnixCartx is a modern e-commerce frontend application built to provide users with a seamless online shopping experience. Users can browse products by category, manage their cart, and complete purchases through Cash on Delivery (COD) or Online Payment options.
 
-Currently, two official plugins are available:
+🚀 Features
+User Authentication (Login / Signup)
+Protected Cart Access (Only logged-in users can add to cart)
+Browse Products by Category
+Category-Based Product Filtering
+Add / Remove Products from Cart
+Cash on Delivery (COD) Payment Option
+Online Payment Integration
+Responsive and Modern UI
+User-Friendly Navigation
+🛍 Product Categories
+Electronics
+Audio
+Accessories
+Wearables
+Peripherals
+Other
+🛠 Tech Stack
+Frontend: React.js
+State Management: Context API / Redux (choose what you used)
+Styling: CSS / Tailwind CSS / Bootstrap (choose what you used)
+HTTP Client: Axios
+Authentication: JWT / Token Based Auth (choose what you used)
+Payment Integration: Razorpay / Stripe / Other (choose what you used)
+📂 Installation
+git clone 
+cd frontend
+npm install
+npm start
+🔐 Authentication Flow
+New users can register using Signup
+Existing users can login securely
+Only authenticated users can:
+Add products to cart
+Proceed to checkout
+💳 Payment Methods
+Cash on Delivery (COD)
+Online Payment Gateway Integration
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 Live Demo
 
-## React Compiler
+Live Demo : https://anixcartx.netlify.app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+👨‍💻 Author
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Anish Prajapti
